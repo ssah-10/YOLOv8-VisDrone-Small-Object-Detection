@@ -141,6 +141,8 @@ The fine-tuned YOLOv8n model was tested using a live Android IP Webcam stream.
 
 ### Demo Preview
 
+![Animated live YOLOv8 detection demo](Demo/live_demo.gif)
+
 ![Live detection demo frame](Demo/live_demo_frame.jpg)
 
 **[▶ Watch or download the live demonstration](Demo/live_demo.mp4)**
@@ -193,6 +195,62 @@ The trained model weights (`best.pt` and `last.pt`) are provided in the `Models/
 - `data.yaml` — YOLO dataset configuration.
 - `Technical_Report.pdf` — five-page technical report.
 - `README.txt` — detailed setup, execution, and reproducibility instructions.
+
+### Directory Structure
+
+```text
+.
+├── Code
+│   └── scripts
+│       ├── common.py
+│       ├── evaluate_baseline.py
+│       ├── evaluate_finetuned.py
+│       ├── inspect_dataset.py
+│       ├── live_demo.py
+│       ├── plot_results.py
+│       ├── prepare_dataset.py
+│       ├── visualize_comparison.py
+│       └── visualize_ground_truth.py
+├── data.yaml
+├── Demo
+│   ├── live_demo_frame.jpg
+│   ├── live_demo.gif
+│   └── live_demo.mp4
+├── Models
+│   ├── best.pt
+│   ├── last.pt
+│   └── yolov8n.pt
+├── README.md
+├── README.txt
+├── Results
+│   ├── Dataset_Statistics
+│   │   ├── class_counts.csv
+│   │   ├── dataset_stats.json
+│   │   ├── inspect_dataset.log
+│   │   ├── inspection.json
+│   │   ├── prepare_dataset.log
+│   │   ├── test_image_index.csv
+│   │   ├── train_image_index.csv
+│   │   └── val_image_index.csv
+│   ├── Evaluation
+│   │   ├── baseline_corrected
+│   │   ├── finetuned_common
+│   │   └── finetuned_visdrone10_test_maxdet1000
+│   ├── Graphs
+│   │   ├── baseline_vs_finetuned_metrics.png
+│   │   ├── box_loss_curve.png
+│   │   ├── cls_loss_curve.png
+│   │   ├── dfl_loss_curve.png
+│   │   └── inference_latency.png
+│   ├── Training
+│   │   └── finetune_yolov8n
+│   └── Visualizations
+│       ├── Ground_Truth
+│       └── Paired_Comparisons
+└── Technical_Report.pdf
+
+17 directories, 32 files
+```
 
 ---
 
