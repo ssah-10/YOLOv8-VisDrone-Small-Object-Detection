@@ -1,0 +1,74 @@
+{
+    "precision": 0.3928654818781179,
+    "recall": 0.03654205257618694,
+    "mAP50": 0.056340681509072975,
+    "mAP50_95": 0.030786819553007966,
+    "per_class": {
+        "person": {
+            "AP50": 0.07847604120512741,
+            "AP50_95": 0.03475118820829979,
+            "precision": 0.7626297577854672,
+            "recall": 0.040245416697100286,
+            "ground_truth_objects": 27382
+        },
+        "bicycle": {
+            "AP50": 0.0014943160982764945,
+            "AP50_95": 0.0005086821826402763,
+            "precision": 0.0,
+            "recall": 0.0,
+            "ground_truth_objects": 1302
+        },
+        "car": {
+            "AP50": 0.18099362005126723,
+            "AP50_95": 0.10072903302217798,
+            "precision": 0.6640550353525703,
+            "recall": 0.1237800099736411,
+            "ground_truth_objects": 28074
+        },
+        "motorcycle": {
+            "AP50": 0.00997307287004653,
+            "AP50_95": 0.004507699642756981,
+            "precision": 0.3939393939393939,
+            "recall": 0.0022241231822070144,
+            "ground_truth_objects": 5845
+        },
+        "bus": {
+            "AP50": 0.02174584481071239,
+            "AP50_95": 0.017200617445299972,
+            "precision": 0.225531914893617,
+            "recall": 0.01802721088435374,
+            "ground_truth_objects": 2940
+        },
+        "truck": {
+            "AP50": 0.04536119401900777,
+            "AP50_95": 0.027023696816872816,
+            "precision": 0.3110367892976589,
+            "recall": 0.03497555471981948,
+            "ground_truth_objects": 2659
+        }
+    },
+    "inference_time_ms": 3.0011469906812125,
+    "fps": 333.2059386311551,
+    "batch_size": 1,
+    "warmup_images": 20,
+    "timing_protocol": "YOLO prediction call; image loading excluded; GPU synchronized; warm-up excluded",
+    "timing_type": "single-image latency",
+    "images_evaluated": 1610,
+    "confidence_threshold": 0.25,
+    "image_size": 640,
+    "iou_thresholds": [
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.6500000000000001,
+        0.7000000000000002,
+        0.7500000000000002,
+        0.8000000000000003,
+        0.8500000000000003,
+        0.9000000000000004,
+        0.9500000000000004
+    ],
+    "model": "yolov8n.pt",
+    "device": "NVIDIA GeForce RTX 5060 Ti",
+    "evaluation": "six common categories"
+}

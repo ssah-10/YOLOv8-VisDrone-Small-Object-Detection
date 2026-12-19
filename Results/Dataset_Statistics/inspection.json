@@ -1,0 +1,229 @@
+{
+  "source_root": "/home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_yolo",
+  "splits": {
+    "train": {
+      "split": "train",
+      "images_dir": "/home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_yolo/VisDrone2019-DET-train/images",
+      "annotations_dir": "/home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_yolo/VisDrone2019-DET-train/annotations",
+      "annotation_format": "visdrone-raw",
+      "n_images": 6471,
+      "image_properties": {
+        "sampled": 300,
+        "min_wh": [
+          960,
+          540
+        ],
+        "max_wh": [
+          2000,
+          1500
+        ],
+        "top_resolutions": [
+          [
+            "1400x1050",
+            118
+          ],
+          [
+            "1400x788",
+            57
+          ],
+          [
+            "1360x765",
+            37
+          ],
+          [
+            "2000x1500",
+            34
+          ],
+          [
+            "1916x1078",
+            24
+          ]
+        ],
+        "exif_rotated_in_sample": 0,
+        "unreadable_in_sample": []
+      },
+      "n_annotation_files": 6471,
+      "images_without_annotation": 0,
+      "annotations_without_image": 0,
+      "examples_images_without_annotation": [],
+      "category_histogram": {
+        "0 (ignored-region)": 8813,
+        "1 (pedestrian)": 79337,
+        "2 (people)": 27059,
+        "3 (bicycle)": 10480,
+        "4 (car)": 144867,
+        "5 (van)": 24956,
+        "6 (truck)": 12875,
+        "7 (tricycle)": 4812,
+        "8 (awning-tricycle)": 3246,
+        "9 (bus)": 5926,
+        "10 (motor)": 29647,
+        "11 (others)": 1532
+      },
+      "rows_with_score_0": 10345,
+      "malformed_rows": 0,
+      "valid_object_size_buckets": {
+        "medium": 116696,
+        "small": 207525,
+        "large": 18984
+      },
+      "objects_per_image": {
+        "mean": 53.04,
+        "median": 42,
+        "max": 902,
+        "p95": 132,
+        "images_with_0_objects": 0,
+        "images_with_50_or_more": 2681
+      }
+    },
+    "val": {
+      "split": "val",
+      "images_dir": "/home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_yolo/VisDrone2019-DET-val/images",
+      "annotations_dir": "/home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_yolo/VisDrone2019-DET-val/annotations",
+      "annotation_format": "visdrone-raw",
+      "n_images": 548,
+      "image_properties": {
+        "sampled": 300,
+        "min_wh": [
+          960,
+          540
+        ],
+        "max_wh": [
+          1920,
+          1080
+        ],
+        "top_resolutions": [
+          [
+            "1360x765",
+            224
+          ],
+          [
+            "960x540",
+            66
+          ],
+          [
+            "1920x1080",
+            10
+          ]
+        ],
+        "exif_rotated_in_sample": 0,
+        "unreadable_in_sample": []
+      },
+      "n_annotation_files": 548,
+      "images_without_annotation": 0,
+      "annotations_without_image": 0,
+      "examples_images_without_annotation": [],
+      "category_histogram": {
+        "0 (ignored-region)": 1378,
+        "1 (pedestrian)": 8844,
+        "2 (people)": 5125,
+        "3 (bicycle)": 1287,
+        "4 (car)": 14064,
+        "5 (van)": 1975,
+        "6 (truck)": 750,
+        "7 (tricycle)": 1045,
+        "8 (awning-tricycle)": 532,
+        "9 (bus)": 251,
+        "10 (motor)": 4886,
+        "11 (others)": 32
+      },
+      "rows_with_score_0": 1410,
+      "malformed_rows": 0,
+      "valid_object_size_buckets": {
+        "medium": 11116,
+        "small": 26575,
+        "large": 1068
+      },
+      "objects_per_image": {
+        "mean": 70.73,
+        "median": 65.0,
+        "max": 317,
+        "p95": 157,
+        "images_with_0_objects": 0,
+        "images_with_50_or_more": 359
+      }
+    },
+    "test-dev": {
+      "split": "test-dev",
+      "images_dir": "/home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_yolo/VisDrone2019-DET-test-dev/images",
+      "annotations_dir": "/home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_yolo/VisDrone2019-DET-test-dev/annotations",
+      "annotation_format": "visdrone-raw",
+      "n_images": 1610,
+      "image_properties": {
+        "sampled": 300,
+        "min_wh": [
+          960,
+          540
+        ],
+        "max_wh": [
+          1920,
+          1080
+        ],
+        "top_resolutions": [
+          [
+            "1400x788",
+            168
+          ],
+          [
+            "1400x1050",
+            50
+          ],
+          [
+            "1360x765",
+            34
+          ],
+          [
+            "1916x1078",
+            31
+          ],
+          [
+            "960x540",
+            11
+          ]
+        ],
+        "exif_rotated_in_sample": 0,
+        "unreadable_in_sample": []
+      },
+      "n_annotation_files": 1610,
+      "images_without_annotation": 0,
+      "annotations_without_image": 0,
+      "examples_images_without_annotation": [],
+      "category_histogram": {
+        "0 (ignored-region)": 2180,
+        "1 (pedestrian)": 21006,
+        "2 (people)": 6376,
+        "3 (bicycle)": 1302,
+        "4 (car)": 28074,
+        "5 (van)": 5771,
+        "6 (truck)": 2659,
+        "7 (tricycle)": 530,
+        "8 (awning-tricycle)": 599,
+        "9 (bus)": 2940,
+        "10 (motor)": 5845,
+        "11 (others)": 265
+      },
+      "rows_with_score_0": 2445,
+      "malformed_rows": 0,
+      "valid_object_size_buckets": {
+        "medium": 21876,
+        "small": 50816,
+        "large": 2410
+      },
+      "objects_per_image": {
+        "mean": 46.65,
+        "median": 36.0,
+        "max": 461,
+        "p95": 123,
+        "images_with_0_objects": 0,
+        "images_with_50_or_more": 513
+      }
+    }
+  },
+  "filename_overlap_between_splits": {
+    "train&val": 0,
+    "train&test-dev": 0,
+    "val&test-dev": 0
+  },
+  "source_yaml_class_names": {},
+  "issues": []
+}

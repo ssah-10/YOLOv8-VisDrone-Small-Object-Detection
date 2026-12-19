@@ -1,0 +1,170 @@
+{
+  "created": "2026-12-18T15:50:21",
+  "seed": 0,
+  "source_root": "/home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_yolo",
+  "source_format": "visdrone-raw",
+  "class_mapping": "official VisDrone category - 1",
+  "classes": [
+    "pedestrian",
+    "people",
+    "bicycle",
+    "car",
+    "van",
+    "truck",
+    "tricycle",
+    "awning-tricycle",
+    "bus",
+    "motor"
+  ],
+  "link_mode": "symlink",
+  "min_box_px": 1.0,
+  "missing_annotation_policy": "skip",
+  "split_policy": "official VisDrone-DET splits; test = test-dev (labelled); no re-splitting",
+  "leakage_check": {
+    "stem_overlap": {
+      "train&val": 0,
+      "train&test": 0,
+      "val&test": 0
+    },
+    "content_overlap": {
+      "train&val": 0,
+      "train&test": 0,
+      "val&test": 0
+    },
+    "leakage_detected": false
+  },
+  "splits": {
+    "train": {
+      "source_split": "train",
+      "source_images_dir": "/home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_yolo/VisDrone2019-DET-train/images",
+      "source_annotation_format": "visdrone-raw",
+      "output_split": "train",
+      "n_source_images": 6471,
+      "n_images_written": 6471,
+      "n_objects_kept": 343204,
+      "counters": {
+        "rows_total": 353550,
+        "ignored_region_rows": 8813,
+        "others_rows": 1532,
+        "images_written": 6471,
+        "labels_kept": 343204,
+        "dropped_degenerate_box": 1
+      },
+      "class_counts": {
+        "pedestrian": 79337,
+        "people": 27059,
+        "bicycle": 10480,
+        "car": 144866,
+        "van": 24956,
+        "truck": 12875,
+        "tricycle": 4812,
+        "awning-tricycle": 3246,
+        "bus": 5926,
+        "motor": 29647
+      },
+      "object_size_buckets_original_pixels": {
+        "medium": 116696,
+        "small": 207524,
+        "large": 18984
+      },
+      "objects_per_image": {
+        "mean": 53.04,
+        "median": 42,
+        "max": 902,
+        "images_with_0_objects": 0,
+        "images_with_50_or_more": 2681
+      },
+      "images_without_annotation_file": 0,
+      "problems_logged_first_n": [
+        "train/9999985_00000_d_0000020.jpg: degenerate box dropped (w=4.00, h=0.00) raw='611,158,4,0,1,4,0,0'"
+      ],
+      "problems_total": 1
+    },
+    "val": {
+      "source_split": "val",
+      "source_images_dir": "/home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_yolo/VisDrone2019-DET-val/images",
+      "source_annotation_format": "visdrone-raw",
+      "output_split": "val",
+      "n_source_images": 548,
+      "n_images_written": 548,
+      "n_objects_kept": 38759,
+      "counters": {
+        "rows_total": 40169,
+        "ignored_region_rows": 1378,
+        "images_written": 548,
+        "labels_kept": 38759,
+        "others_rows": 32
+      },
+      "class_counts": {
+        "pedestrian": 8844,
+        "people": 5125,
+        "bicycle": 1287,
+        "car": 14064,
+        "van": 1975,
+        "truck": 750,
+        "tricycle": 1045,
+        "awning-tricycle": 532,
+        "bus": 251,
+        "motor": 4886
+      },
+      "object_size_buckets_original_pixels": {
+        "medium": 11116,
+        "small": 26575,
+        "large": 1068
+      },
+      "objects_per_image": {
+        "mean": 70.73,
+        "median": 65,
+        "max": 317,
+        "images_with_0_objects": 0,
+        "images_with_50_or_more": 359
+      },
+      "images_without_annotation_file": 0,
+      "problems_logged_first_n": [],
+      "problems_total": 0
+    },
+    "test": {
+      "source_split": "test-dev",
+      "source_images_dir": "/home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_yolo/VisDrone2019-DET-test-dev/images",
+      "source_annotation_format": "visdrone-raw",
+      "output_split": "test",
+      "n_source_images": 1610,
+      "n_images_written": 1610,
+      "n_objects_kept": 75102,
+      "counters": {
+        "rows_total": 77547,
+        "others_rows": 265,
+        "ignored_region_rows": 2180,
+        "images_written": 1610,
+        "labels_kept": 75102
+      },
+      "class_counts": {
+        "pedestrian": 21006,
+        "people": 6376,
+        "bicycle": 1302,
+        "car": 28074,
+        "van": 5771,
+        "truck": 2659,
+        "tricycle": 530,
+        "awning-tricycle": 599,
+        "bus": 2940,
+        "motor": 5845
+      },
+      "object_size_buckets_original_pixels": {
+        "medium": 21876,
+        "small": 50816,
+        "large": 2410
+      },
+      "objects_per_image": {
+        "mean": 46.65,
+        "median": 36,
+        "max": 461,
+        "images_with_0_objects": 0,
+        "images_with_50_or_more": 513
+      },
+      "images_without_annotation_file": 0,
+      "problems_logged_first_n": [],
+      "problems_total": 0
+    }
+  }
+}

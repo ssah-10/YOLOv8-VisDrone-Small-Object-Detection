@@ -1,0 +1,54 @@
+{
+  "confidence_threshold": 0.25,
+  "max_predictions_per_image": 100,
+  "class_mapping": [
+    "person",
+    "bicycle",
+    "car",
+    "motorcycle",
+    "bus",
+    "truck"
+  ],
+  "selected_images": [
+    {
+      "image": "0000073_03155_d_0000004.jpg",
+      "gt_count": 100,
+      "small_count": 100,
+      "small_ratio": 1.0,
+      "baseline_detections_at_0.25": 24,
+      "finetuned_detections_at_0.25": 74
+    },
+    {
+      "image": "9999938_00000_d_0000300.jpg",
+      "gt_count": 100,
+      "small_count": 100,
+      "small_ratio": 1.0,
+      "baseline_detections_at_0.25": 0,
+      "finetuned_detections_at_0.25": 28
+    },
+    {
+      "image": "9999979_00000_d_0000029.jpg",
+      "gt_count": 100,
+      "small_count": 100,
+      "small_ratio": 1.0,
+      "baseline_detections_at_0.25": 7,
+      "finetuned_detections_at_0.25": 36
+    },
+    {
+      "image": "0000074_16210_d_0000032.jpg",
+      "gt_count": 99,
+      "small_count": 99,
+      "small_ratio": 1.0,
+      "baseline_detections_at_0.25": 24,
+      "finetuned_detections_at_0.25": 44
+    },
+    {
+      "image": "9999938_00000_d_0000170.jpg",
+      "gt_count": 99,
+      "small_count": 99,
+      "small_ratio": 1.0,
+      "baseline_detections_at_0.25": 0,
+      "finetuned_detections_at_0.25": 19
+    }
+  ]
+}

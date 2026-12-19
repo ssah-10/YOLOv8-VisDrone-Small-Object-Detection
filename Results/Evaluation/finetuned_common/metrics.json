@@ -1,0 +1,78 @@
+{
+    "precision": 0.5130995170069477,
+    "recall": 0.3121875138696468,
+    "mAP50": 0.30822705644729503,
+    "mAP50_95": 0.17695105985519125,
+    "per_class": {
+        "person": {
+            "AP50": 0.1983114615408866,
+            "AP50_95": 0.07513949661955596,
+            "precision": 0.56783200095454,
+            "recall": 0.17380030677087138,
+            "ground_truth_objects": 27382
+        },
+        "bicycle": {
+            "AP50": 0.03738739180461318,
+            "AP50_95": 0.016962263754118977,
+            "precision": 0.27956989247311825,
+            "recall": 0.039938556067588324,
+            "ground_truth_objects": 1302
+        },
+        "car": {
+            "AP50": 0.6440458492426919,
+            "AP50_95": 0.39132605304698964,
+            "precision": 0.6746638936344054,
+            "recall": 0.6470755859514141,
+            "ground_truth_objects": 28074
+        },
+        "motorcycle": {
+            "AP50": 0.209817011270711,
+            "AP50_95": 0.08000282884884194,
+            "precision": 0.4681818181818182,
+            "recall": 0.21146278870829768,
+            "ground_truth_objects": 5845
+        },
+        "bus": {
+            "AP50": 0.44720234921695023,
+            "AP50_95": 0.3034049052500586,
+            "precision": 0.662,
+            "recall": 0.45034013605442175,
+            "ground_truth_objects": 2940
+        },
+        "truck": {
+            "AP50": 0.3125982756079174,
+            "AP50_95": 0.19487081161158237,
+            "precision": 0.4263494967978042,
+            "recall": 0.3505077096652877,
+            "ground_truth_objects": 2659
+        }
+    },
+    "inference_time_ms": 3.1099170167683763,
+    "fps": 321.55198823894506,
+    "batch_size": 1,
+    "warmup_images": 20,
+    "timing_protocol": "YOLO prediction call; image loading excluded; GPU synchronized; warm-up excluded",
+    "timing_type": "single-image latency",
+    "images_evaluated": 1610,
+    "confidence_threshold": 0.25,
+    "prediction_confidence_floor": 0.001,
+    "nms_iou": 0.7,
+    "max_det": 300,
+    "image_size": 640,
+    "iou_thresholds": [
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.6500000000000001,
+        0.7000000000000002,
+        0.7500000000000002,
+        0.8000000000000003,
+        0.8500000000000003,
+        0.9000000000000004,
+        0.9500000000000004
+    ],
+    "model": "results/finetune_yolov8n/weights/best.pt",
+    "device": "NVIDIA GeForce RTX 5060 Ti",
+    "evaluation": "six common categories",
+    "class_mapping": "VisDrone pedestrian and people -> person; motor -> motorcycle (approximate); bicycle, car, bus and truck mapped directly"
+}

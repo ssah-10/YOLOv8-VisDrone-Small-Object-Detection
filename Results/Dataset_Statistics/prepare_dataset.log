@@ -1,0 +1,14 @@
+15:50:16 | INFO    | Source format: visdrone-raw | class mapping: official VisDrone category - 1
+15:50:18 | INFO    | Leakage check: {'stem_overlap': {'train&val': 0, 'train&test': 0, 'val&test': 0}, 'content_overlap': {'train&val': 0, 'train&test': 0, 'val&test': 0}, 'leakage_detected': False}
+15:50:20 | INFO    | [train] images=6471 objects=343204 | ignored-region rows=8813 others=1532 score0=0 | clipped=0 dropped=1 malformed=0
+15:50:21 | INFO    | [val] images=548 objects=38759 | ignored-region rows=1378 others=32 score0=0 | clipped=0 dropped=0 malformed=0
+15:50:21 | INFO    | [test] images=1610 objects=75102 | ignored-region rows=2180 others=265 score0=0 | clipped=0 dropped=0 malformed=0
+15:50:21 | INFO    | ======================================================================
+15:50:21 | INFO    | split    images    objects
+15:50:21 | INFO    | train      6471     343204
+15:50:21 | INFO    | val         548      38759
+15:50:21 | INFO    | test       1610      75102
+15:50:21 | INFO    | data.yaml : /home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/data.yaml
+15:50:21 | INFO    | dataset   : /home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/datasets/visdrone_prepared
+15:50:21 | INFO    | stats     : /home/ssah/BS_AI_7th_Semester/Computer Vision/Theory/CV_Assignment2/Computer-Vision-Assignment-2/results/dataset/dataset_stats.json
+15:50:21 | INFO    | Next: verify annotations visually (Stage 2) BEFORE any training.
